@@ -1,9 +1,9 @@
 # The Collector
 
-A watch tool for any collector: look up watches by brand, model or style, see period advertising, check sold prices, and save favorites on your device.
+A watch tool for any collector: look up watches by brand, model or style, see period advertising searches, check sold prices, and build a collection saved on your device.
 
 ## Today
-- Starter catalog with brand stories and period ads
+- Starter catalog with short model histories
 - Search links for any other watch: ads, sold prices, listings
 - Favorites saved in your browser
 
