@@ -8,7 +8,7 @@ A personal watch-collection tool: my watches and bands, catalogued from my own p
 - Previews band swaps virtually, using each item's actual photo at its true relative scale
 - Keeps each watch's own details with its entry
 
-The collection is mostly budget vintage pieces from the 1960s–2000s, several of them inherited from my grandfather and grandmother — the point of the tool is enjoying combinations without handling the originals more than necessary.
+The collection is mostly vintage pieces from the 1960s–2000s, several of them inherited from my grandfather and grandmother — the point of the tool is enjoying combinations without handling the originals more than necessary.
 
 ## Watch Finder (new, December 2026)
 
